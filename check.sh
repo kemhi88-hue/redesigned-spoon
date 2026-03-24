@@ -1,0 +1,15 @@
+#!/bin/bash
+echo "=== KIỂM TRA HỆ THỐNG ==="
+echo "Thời gian: $(date)"
+echo "Working dir: $PWD"
+echo ""
+echo "=== KIỂM TRA CÔNG CỤ ==="
+echo -n "adb: "
+which adb || echo "NOT FOUND"
+echo -n "jq: "
+which jq || echo "NOT FOUND"
+echo -n "curl: "
+which curl || echo "NOT FOUND"
+echo ""
+echo "=== LIỆT KÊ FILE ==="
+ls -la /workspaces/codespaces-blank/ | head -20
